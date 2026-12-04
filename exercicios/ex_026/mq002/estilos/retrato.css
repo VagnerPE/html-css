@@ -2,6 +2,6 @@
 /*CONFIGURAÇÃO DA ORIENTAÇÃO EM PÉ*/
 
 body {
-
-    background-color: brown;
+  background-image:  url(../imagens/cev-portrait.jpg);
+  background-position: center bottom;
 }
