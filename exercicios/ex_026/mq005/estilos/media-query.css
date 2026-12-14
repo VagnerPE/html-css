@@ -9,7 +9,8 @@ Desktop 992px a 1200px
 Grandes Telas acima de 1200px
 */
 
-@media screen and (min-width:768) {
+@media screen and (min-width:600px) {
+
    i#burguer {
       display: none;
    }
@@ -18,7 +19,13 @@ Grandes Telas acima de 1200px
       display: block;
    }
 
-   menu >ul >li {
+   menu > ul > li {
     display: inline-block;
    }
+
+   main {
+      width= 768px;
+   }
 }   
+
+
