@@ -19,6 +19,12 @@ body {
     background: black url(../imagens/back-phone.jpg) no-repeat;
 }
 
+id#burguer {
+    background-color: rgb(48, 48, 48);
+    color: white;
+    display: block;
+}
+
 main {
      background-color: rgba(255, 255, 255, 0.842);
      width: 90vw;
