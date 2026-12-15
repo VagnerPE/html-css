@@ -1,0 +1,22 @@
+@charset "UTF-8";
+
+/* tODAS AS MEDIAS */
+/* Tipycal Devyce Breakpoints 
+pequenas telas : até 600 px
+Celular 600px a 768px
+Tablet 768px a 992px
+Desktop 992px a 1200px
+Grandes Telas acima de 1200px
+*/
+
+@media screen and (min-width:768) and (max-width:992) {
+    section#login {
+        width: 90vw;
+    }
+    section#login > div#imagem {
+        float: left;
+    }
+    section#login > div#formulario{
+        float: right;
+    }
+}
