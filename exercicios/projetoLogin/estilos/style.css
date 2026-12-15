@@ -46,7 +46,7 @@ section#login > div#imagem {
     background: #5f2c82 url(../imagens/img_loginPQ.jpg) no-repeat;
     background-size: cover;
     background-position: left bottom;
-    height: 350px;
+    height: 300px;
 }
 
 section#login > div#formulario {
@@ -54,3 +54,31 @@ section#login > div#formulario {
     padding: 10px;
 }
 
+div#formulario > h1 {
+    text-align: left;
+    margin-bottom: 10px;
+    font-size: 1em;
+
+}
+
+div#formulario > p {
+    font-size: .6em;
+}
+
+div#formulario > form {
+   text-align: left; 
+   font-size: .7em; 
+   
+}
+
+div#formulario > form > div#usuario {
+   text-align: right; 
+   font-size: .7em; 
+   
+}
+
+div#formulario > form > div#senha {
+   text-align: right; 
+   font-size: .7em; 
+   
+}
