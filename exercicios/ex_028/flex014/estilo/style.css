@@ -1,0 +1,64 @@
+@charset "UTF-8";
+
+
+.cabecalho {
+    background-color: #e0a5a5;
+    padding: 10px 10px 5px;
+}
+
+/* Eixo flex exclusivo para logo e título */
+.topo-marca {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;    /* Espaço entre a linha do título e a barra de navegação */
+}
+
+.logo {
+    width: 85px;
+    height: auto;
+}
+
+.titulo {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+/* Barra de navegação independente abaixo */
+.menu {
+    
+    display: flex ;
+    justify-content: flex-end; /* Alinha todos os links à direita */
+    gap: 15px;              /* Espaço entre os links */
+    border-top: 1px solid #ddd; /* Linha divisória opcional */
+    padding-top: 5px;
+    padding-bottom: 0;
+    
+}
+
+.menu >a {
+    background-color: rgb(145, 69, 15);
+    text-decoration: none;
+    color: white;
+    font-size: .8em;
+    font-weight: 450;
+    border-radius: 8px;
+    padding: 5px;
+}  
+
+.menu a:hover {
+    color: #e4ec9f;
+}
+
+
+article.media-text {
+    display: flex;
+    flex-flow: row wrap;
+    align-items:normal;
+    padding: auto;
+    gap: 15px;
+    margin-bottom: 12px;    /* Espaço entre a linha do título e a barra de navegação */
+}
+
+
+
